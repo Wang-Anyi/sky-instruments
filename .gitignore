@@ -1,0 +1,9 @@
+# 受版权保护的游戏音源与生成产物（不入库）
+samples/
+samples.js
+all.html
+apk/
+*.idsig
+*.apk
+__pycache__/
+*.pyc
